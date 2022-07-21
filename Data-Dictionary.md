@@ -1,6 +1,4 @@
-Data Variables:
-
-Base Variables: 
+Variables: 
 * AUTO.ID: the species identified by the processing program Kaleidoscope 
 * ALTERNATES: the alternative species ID(s) for AUTO.ID DATE: the date the bat call was recorded, in yyyy-mm-dd format 
 * TIME: the time the bat call was recorded, in hh:mm:ss format 
