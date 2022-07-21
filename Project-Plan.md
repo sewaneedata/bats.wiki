@@ -1,4 +1,4 @@
-# Exploratory analyses: 
+# Exploratory analyses
 
 Long-Term trends (yearly) + Climate trends (temperature/weather)
 
