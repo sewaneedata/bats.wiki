@@ -1,7 +1,7 @@
    Hello! We are the Bats Project, and this is our interactive dashboard that we created with Datalab for Dr. Amy Turner and the Sewanee Bat Study. 
 
 
-    Dr. Turner and her team are all a part of the The Office of Environmental Stewardship and Sustainability and their current problem is that some bat species found in Sewanee are suffering from a fungal disease known as White-Nose Syndrome, and it’s had quite the detrimental impact on population numbers. To make efforts for the sake of bat conservation, the OESS wants to re-examine their land management practices to see what would be best for bats. To assess this, the Sewanee Bat Study has been observing bat activity with monitors for the past six years. 
+   Dr. Turner and her team are all a part of the The Office of Environmental Stewardship and Sustainability and their current problem is that some bat species found in Sewanee are suffering from a fungal disease known as White-Nose Syndrome, and it’s had quite the detrimental impact on population numbers. To make efforts for the sake of bat conservation, the OESS wants to re-examine their land management practices to see what would be best for bats. To assess this, the Sewanee Bat Study has been observing bat activity with monitors for the past six years. 
 However, there has never been an effort to visualize all of the data at once, which is why our team was brought on board. We decided that an interactive dashboard would be the best way to display such a rich dataset, as this would allow Dr. Turner and her team to manipulate graphs as they wish to paint a picture of crucial management areas, species proportions, and much more. 
 
 
