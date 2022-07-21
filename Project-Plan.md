@@ -1,4 +1,4 @@
-#Exploratory analyses: 
+# Exploratory analyses: 
 
 Long-Term trends (yearly) + Climate trends (temperature/weather)
 
@@ -12,7 +12,7 @@ Diversity trends (species proportions)
 
 Sensor accuracy/recording effort analysis Dashboard integration Take all exploratory analyses and integrate them into the dashboard
 
-#Dashboard integration
+# Dashboard integration
 
 About tab
 
