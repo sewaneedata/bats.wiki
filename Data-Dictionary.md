@@ -2,7 +2,8 @@ Variables:
 * AUTO.ID: the species identified by the processing program Kaleidoscope 
 * ALTERNATES: the alternative species ID(s) for AUTO.ID DATE: the date the bat call was recorded, in yyyy-mm-dd format 
 * TIME: the time the bat call was recorded, in hh:mm:ss format 
-* COMPARTMENT: the compartment the recording device was placed in SITE: the site within the compartment the recording device was placed in path: the file path the data was read from (for purposes of error tracing) Calculated variables: 
+* COMPARTMENT: the compartment the recording device was placed in SITE: the site within the compartment the recording device was placed in 
+* path: the file path the data was read from (for purposes of error tracing) Calculated variables: 
    * year: the year in which the call was recorded month: the named month in which the call was recorded 
    * monthN: the numeric month in which the call was recorded hour: the hour in which the call was recorded          
    * type: the environmental type of the compartment/site in which the call was recorded types: managed, unmanaged, or cove 
